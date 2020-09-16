@@ -10,3 +10,14 @@ npm install -g @vue/cli
 
 Install Git from https://git-scm.com/download/win
 
+## Mockoon
+
+Install Mockoon from https://mockoon.com/
+
+## VS Code
+
+Install VS code from https://code.visualstudio.com/
+
+## Install Vetur plugin for VS Code
+
+

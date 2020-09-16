@@ -20,4 +20,10 @@ Install VS code from https://code.visualstudio.com/
 
 ## Install Vetur plugin for VS Code
 
+## Install node modules
+
+Go to healthapp/tophealth directory and type:
+
+npm install
+
 
